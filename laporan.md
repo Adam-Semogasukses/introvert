@@ -84,12 +84,13 @@ Masalah yang masih tersisa (didokumentasikan apa adanya):
 ## 4. Git
 
 - Commit: `feat: karakter berdiri main gitar 3D prosedural + IK + headbang sinkron audio`
-  (49 file; tidak ada file >100 MB yang baru — `Pria.glb`/`song.wav`/`rec1.mp4` tidak ikut).
-- Remote: `origin → https://github.com/Adam-Semogasukses/introvert.git`
-- Catatan: percobaan commit/push pertama kali terhalang classifier auto-mode yang sedang
-  error di sisi provider; commit lokal berhasil setelah instruksi diulang. Status push
-  terakhir: lihat `git log`/`git status` di repo (bila push gagal karena auth/jaringan,
-  commit tetap aman secara lokal).
+  (55 file; tidak ada file >100 MB — `Pria.glb`/`song.wav`/`rec1.mp4` tidak ikut).
+- Remote: `origin → https://github.com/Adam-Semogasukses/introvert.git` — **push berhasil**
+  (`* [new branch] main -> main`, branch terlacak `origin/main`).
+- Catatan proses: percobaan commit pertama terhalang classifier auto-mode yang error di sisi
+  provider (bukan kesalahan kode). Push pertama ditolak GitHub karena `Pria.glb` 129 MB
+  ter-track sejak commit lama "tes" — diselesaikan dengan root-commit baru tanpa file besar
+  itu (file tetap ada di disk, masuk `.gitignore`), lalu push lolos.
 
 ## 5. Cara menjalankan
 

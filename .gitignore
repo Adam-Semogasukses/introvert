@@ -1,0 +1,13 @@
+# Model & media besar — jangan commit (GitHub limit 100MB/file)
+*.mp4
+*.wav
+*.fbx
+# Pria.glb (130MB) sudah ter-track sebelum aturan ini; jangan commit perubahan isinya.
+# File artefak verifikasi & cache
+scripts/models/
+node_modules/
+*.log
+/scratch/
+
+# Model karakter 130MB — tidak di-commit (batas GitHub 100MB). File tetap di disk.
+Pria.glb

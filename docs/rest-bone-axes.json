@@ -1,0 +1,592 @@
+{
+ "total": 113,
+ "hipsName": "mixamorigHips",
+ "mixamoCount": 65,
+ "boneCount": 47,
+ "mixNames": [
+  "mixamorigHips",
+  "mixamorigLeftUpLeg",
+  "mixamorigLeftLeg",
+  "mixamorigLeftFoot",
+  "mixamorigLeftToeBase",
+  "mixamorigLeftToe_End",
+  "mixamorigRightUpLeg",
+  "mixamorigRightLeg",
+  "mixamorigRightFoot",
+  "mixamorigRightToeBase",
+  "mixamorigRightToe_End",
+  "mixamorigSpine",
+  "mixamorigSpine1",
+  "mixamorigSpine2",
+  "mixamorigLeftShoulder",
+  "mixamorigLeftArm",
+  "mixamorigLeftForeArm",
+  "mixamorigLeftHand",
+  "mixamorigLeftHandIndex1",
+  "mixamorigLeftHandIndex2",
+  "mixamorigLeftHandIndex3",
+  "mixamorigLeftHandIndex4",
+  "mixamorigLeftHandMiddle1",
+  "mixamorigLeftHandMiddle2",
+  "mixamorigLeftHandMiddle3",
+  "mixamorigLeftHandMiddle4",
+  "mixamorigLeftHandPinky1",
+  "mixamorigLeftHandPinky2",
+  "mixamorigLeftHandPinky3",
+  "mixamorigLeftHandPinky4"
+ ],
+ "axes": {
+  "Hips": {
+   "key": "mixamorigHips",
+   "posWorld": [
+    0.4285614474138384,
+    -0.04784657377175394,
+    7.985626675091572e-06
+   ],
+   "boneDirWorld": [
+    0.06297712903806647,
+    -0.5606923860082286,
+    -0.8256257805389329
+   ],
+   "restQuatLocal": [
+    -0.5,
+    0.5,
+    -0.5,
+    0.5
+   ]
+  },
+  "Spine": {
+   "key": "mixamorigSpine",
+   "posWorld": [
+    0.4267935990303326,
+    -0.004503348262104148,
+    7.9913744499859e-06
+   ],
+   "boneDirWorld": [
+    -0.04075252878995304,
+    0.9991692706429709,
+    1.3230199755147412e-07
+   ],
+   "restQuatLocal": [
+    -0.02038055658340454,
+    -5.442090124352893e-15,
+    -8.908634940851812e-10,
+    0.9997923374176025
+   ]
+  },
+  "Spine1": {
+   "key": "mixamorigSpine1",
+   "posWorld": [
+    0.424731145296162,
+    0.04606383013135383,
+    7.998070151013306e-06
+   ],
+   "boneDirWorld": [
+    -0.040753704013172305,
+    0.999169222709141,
+    1.3241483395217556e-07
+   ],
+   "restQuatLocal": [
+    3.259629366425543e-08,
+    4.940493306614894e-15,
+    -9.992007221626409e-16,
+    1
+   ]
+  },
+  "Spine2": {
+   "key": "mixamorigSpine2",
+   "posWorld": [
+    0.42237398607812526,
+    0.10385491932722735,
+    8.005728911217147e-06
+   ],
+   "boneDirWorld": [
+    -0.04930755031796988,
+    0.9099465927518836,
+    -0.4117838799915295
+   ],
+   "restQuatLocal": [
+    -2.220446049250313e-16,
+    -6.1062270589548346e-15,
+    -1.3877787807814457e-16,
+    1
+   ]
+  },
+  "Neck": {
+   "key": "mixamorigNeck",
+   "posWorld": [
+    0.41972224532102553,
+    0.16886979813163372,
+    8.014345586807184e-06
+   ],
+   "boneDirWorld": [
+    0.29343098788614647,
+    0.9559802588694707,
+    1.411950899584542e-07
+   ],
+   "restQuatLocal": [
+    0.020380526781082153,
+    6.958553115096527e-15,
+    8.908591642153851e-10,
+    0.9997923374176025
+   ]
+  },
+  "Head": {
+   "key": "mixamorigHead",
+   "posWorld": [
+    0.4353383898491904,
+    0.21974624439971008,
+    8.02185986792433e-06
+   ],
+   "boneDirWorld": [
+    0.29343180669828106,
+    0.9559800075408285,
+    1.4119930791012866e-07
+   ],
+   "restQuatLocal": [
+    -4.787346507203315e-17,
+    7.031305198452673e-17,
+    -3.59342292927849e-15,
+    1
+   ]
+  },
+  "HeadTop_End": {
+   "key": "mixamorigHeadTop_End",
+   "posWorld": [
+    0.4668240338548307,
+    0.32232423869631877,
+    8.037010751506874e-06
+   ],
+   "boneDirWorld": [
+    0,
+    -1,
+    0
+   ],
+   "restQuatLocal": [
+    -4.787346507203315e-17,
+    7.031305198452673e-17,
+    -3.59342292927849e-15,
+    1
+   ]
+  },
+  "LeftShoulder": {
+   "key": "mixamorigLeftShoulder",
+   "posWorld": [
+    0.41946911561225586,
+    0.15746287522359056,
+    -0.024251541208519238
+   ],
+   "boneDirWorld": [
+    -0.009553859371657914,
+    -0.42932939979405144,
+    -0.9030974422749664
+   ],
+   "restQuatLocal": [
+    0.5886502861976624,
+    0.3836018145084381,
+    -0.6064510941505432,
+    0.37223339080810547
+   ]
+  },
+  "LeftArm": {
+   "key": "mixamorigLeftArm",
+   "posWorld": [
+    0.418962771378572,
+    0.134708880478644,
+    -0.07211473079105571
+   ],
+   "boneDirWorld": [
+    -0.001438635123871552,
+    -0.7441198608739891,
+    -0.6680445815825884
+   ],
+   "restQuatLocal": [
+    0.19637562334537506,
+    -0.0012446277542039752,
+    -0.006214417517185211,
+    0.9805082678794861
+   ]
+  },
+  "LeftForeArm": {
+   "key": "mixamorigLeftForeArm",
+   "posWorld": [
+    0.4188050404730509,
+    0.05312412175535612,
+    -0.14535865138847248
+   ],
+   "boneDirWorld": [
+    0.23656807335538294,
+    -0.7232087061084669,
+    -0.6488487605581436
+   ],
+   "restQuatLocal": [
+    0.006561951246112585,
+    0.000790858524851501,
+    0.11966745555400848,
+    0.992792010307312
+   ]
+  },
+  "LeftHand": {
+   "key": "mixamorigLeftHand",
+   "posWorld": [
+    0.4414976912221327,
+    -0.016249240227267356,
+    -0.2075990801305259
+   ],
+   "boneDirWorld": [
+    0.4442615833109449,
+    -0.6323131466459506,
+    -0.6346745072655345
+   ],
+   "restQuatLocal": [
+    -0.012891953811049461,
+    -0.014105934649705887,
+    -0.04056435450911522,
+    0.9989942312240601
+   ]
+  },
+  "RightShoulder": {
+   "key": "mixamorigRightShoulder",
+   "posWorld": [
+    0.41997537223725995,
+    0.15746286758410222,
+    0.024267570822571218
+   ],
+   "boneDirWorld": [
+    0.009551158695318956,
+    -0.4293295389804435,
+    0.9030974046726171
+   ],
+   "restQuatLocal": [
+    0.595150887966156,
+    -0.3793672025203705,
+    0.6003971695899963,
+    0.37603092193603516
+   ]
+  },
+  "RightArm": {
+   "key": "mixamorigRightArm",
+   "posWorld": [
+    0.42048157346155357,
+    0.13470885990921877,
+    0.07213077009343269
+   ],
+   "boneDirWorld": [
+    -0.013677496001157927,
+    -0.7440506427269354,
+    0.6679832087416365
+   ],
+   "restQuatLocal": [
+    0.1957228034734726,
+    0.004039210267364979,
+    0.020233653485774994,
+    0.9804421663284302
+   ]
+  },
+  "RightForeArm": {
+   "key": "mixamorigRightForeArm",
+   "posWorld": [
+    0.41898184502225316,
+    0.05312419637995415,
+    0.1453746895243111
+   ],
+   "boneDirWorld": [
+    0.2449324567757191,
+    -0.7216649511162939,
+    0.6474625780291301
+   ],
+   "restQuatLocal": [
+    0.006505591329187155,
+    -0.0008531372877769172,
+    -0.13003140687942505,
+    0.9914881587028503
+   ]
+  },
+  "RightHand": {
+   "key": "mixamorigRightHand",
+   "posWorld": [
+    0.44252709636031107,
+    -0.01624914384444709,
+    0.2076149876553265
+   ],
+   "boneDirWorld": [
+    0.44012430425481286,
+    -0.6285735935495156,
+    0.6412377361762683
+   ],
+   "restQuatLocal": [
+    -0.014966006390750408,
+    0.025493986904621124,
+    0.05329735577106476,
+    0.9981410503387451
+   ]
+  },
+  "LeftUpLeg": {
+   "key": "mixamorigLeftUpLeg",
+   "posWorld": [
+    0.43126806267358114,
+    -0.07194387053919066,
+    -0.035475552136581184
+   ],
+   "boneDirWorld": [
+    -0.005093873827718446,
+    -0.9977592237923039,
+    -0.06671269584424352
+   ],
+   "restQuatLocal": [
+    8.586349576944485e-05,
+    0.002551503013819456,
+    -0.9994395971298218,
+    0.03337475657463074
+   ]
+  },
+  "LeftLeg": {
+   "key": "mixamorigLeftLeg",
+   "posWorld": [
+    0.4302975888450999,
+    -0.26203480065747853,
+    -0.04818551071309092
+   ],
+   "boneDirWorld": [
+    -0.04648823911676388,
+    -0.9968459612121675,
+    -0.06431930689001783
+   ],
+   "restQuatLocal": [
+    -0.020703211426734924,
+    2.605200461403001e-05,
+    -0.0011713874991983175,
+    0.9997850060462952
+   ]
+  },
+  "LeftFoot": {
+   "key": "mixamorigLeftFoot",
+   "posWorld": [
+    0.4224704192997621,
+    -0.42987256989187506,
+    -0.0590148759381816
+   ],
+   "boneDirWorld": [
+    0.74657053446669,
+    -0.5557090077747481,
+    -0.36581407264363935
+   ],
+   "restQuatLocal": [
+    0.4684491455554962,
+    -0.17586317658424377,
+    0.095737524330616,
+    0.8605009317398071
+   ]
+  },
+  "RightUpLeg": {
+   "key": "mixamorigRightUpLeg",
+   "posWorld": [
+    0.43177787164343323,
+    -0.07194388401625179,
+    0.03549152085656782
+   ],
+   "boneDirWorld": [
+    -0.006530646071010939,
+    -0.9977509109896804,
+    0.06671184513381537
+   ],
+   "restQuatLocal": [
+    0.00011018846271326765,
+    -0.0032710619270801544,
+    0.9994375705718994,
+    0.03337441384792328
+   ]
+  },
+  "RightLeg": {
+   "key": "mixamorigRightLeg",
+   "posWorld": [
+    0.4305336562245949,
+    -0.2620348878947082,
+    0.048201428181525646
+   ],
+   "boneDirWorld": [
+    -0.06311162276922541,
+    -0.9959355023610887,
+    0.06426039377564359
+   ],
+   "restQuatLocal": [
+    -0.028306735679507256,
+    -3.671226295409724e-05,
+    0.0011763466754928231,
+    0.9995986223220825
+   ]
+  },
+  "RightFoot": {
+   "key": "mixamorigRightFoot",
+   "posWorld": [
+    0.41989795133194896,
+    -0.42987205687314123,
+    0.05903072640733887
+   ],
+   "boneDirWorld": [
+    0.7618885411269962,
+    -0.541017549036516,
+    0.35612618905929744
+   ],
+   "restQuatLocal": [
+    0.4841134548187256,
+    0.16571250557899475,
+    -0.09393572062253952,
+    0.8540197014808655
+   ]
+  },
+  "LeftToeBase": {
+   "key": "mixamorigLeftToeBase",
+   "posWorld": [
+    0.48414765850391217,
+    -0.47578195931736045,
+    -0.08923626965927649
+   ],
+   "boneDirWorld": [
+    0.8945796957988684,
+    0.02708413609969123,
+    -0.4460870065762257
+   ],
+   "restQuatLocal": [
+    0.3028944134712219,
+    -0.05014393478631973,
+    0.015961134806275368,
+    0.9515702128410339
+   ]
+  },
+  "RightToeBase": {
+   "key": "mixamorigRightToeBase",
+   "posWorld": [
+    0.4845532207310113,
+    -0.4757838057633844,
+    0.08925225285217914
+   ],
+   "boneDirWorld": [
+    0.8948959797755934,
+    0.027016173536396237,
+    0.4454562961154907
+   ],
+   "restQuatLocal": [
+    0.2943473160266876,
+    0.06816226989030838,
+    -0.021052047610282898,
+    0.9530321955680847
+   ]
+  }
+ },
+ "sampleNames": [
+  "Bone",
+  "Bone001",
+  "Bone002",
+  "Bone005",
+  "Bone007",
+  "Bone008",
+  "Bone015",
+  "Bone039",
+  "Bone040",
+  "Bone016",
+  "Bone037",
+  "Bone038",
+  "Bone017",
+  "Bone041",
+  "Bone042",
+  "Bone018",
+  "Bone043",
+  "Bone044",
+  "Bone019",
+  "Bone020",
+  "Bone036",
+  "Bone003",
+  "Bone004",
+  "Bone006",
+  "Bone021",
+  "Bone022",
+  "Bone029",
+  "Bone030",
+  "Bone023",
+  "Bone031",
+  "Bone032",
+  "Bone024",
+  "Bone033",
+  "Bone034",
+  "Bone025",
+  "Bone027",
+  "Bone028",
+  "Bone026",
+  "Bone035",
+  "Bone009",
+  "Bone010",
+  "Bone011",
+  "Bone014",
+  "Bone046",
+  "Bone012",
+  "Bone013",
+  "Bone045",
+  "neutral_bone",
+  "mixamorigHips",
+  "mixamorigLeftUpLeg",
+  "mixamorigLeftLeg",
+  "mixamorigLeftFoot",
+  "mixamorigLeftToeBase",
+  "mixamorigLeftToe_End",
+  "mixamorigRightUpLeg",
+  "mixamorigRightLeg",
+  "mixamorigRightFoot",
+  "mixamorigRightToeBase",
+  "mixamorigRightToe_End",
+  "mixamorigSpine",
+  "mixamorigSpine1",
+  "mixamorigSpine2",
+  "mixamorigLeftShoulder",
+  "mixamorigLeftArm",
+  "mixamorigLeftForeArm",
+  "mixamorigLeftHand",
+  "mixamorigLeftHandIndex1",
+  "mixamorigLeftHandIndex2",
+  "mixamorigLeftHandIndex3",
+  "mixamorigLeftHandIndex4",
+  "mixamorigLeftHandMiddle1",
+  "mixamorigLeftHandMiddle2",
+  "mixamorigLeftHandMiddle3",
+  "mixamorigLeftHandMiddle4",
+  "mixamorigLeftHandPinky1",
+  "mixamorigLeftHandPinky2",
+  "mixamorigLeftHandPinky3",
+  "mixamorigLeftHandPinky4",
+  "mixamorigLeftHandRing1",
+  "mixamorigLeftHandRing2",
+  "mixamorigLeftHandRing3",
+  "mixamorigLeftHandRing4",
+  "mixamorigLeftHandThumb1",
+  "mixamorigLeftHandThumb2",
+  "mixamorigLeftHandThumb3",
+  "mixamorigLeftHandThumb4",
+  "mixamorigNeck",
+  "mixamorigHead",
+  "mixamorigHeadTop_End",
+  "mixamorigRightShoulder",
+  "mixamorigRightArm",
+  "mixamorigRightForeArm",
+  "mixamorigRightHand",
+  "mixamorigRightHandIndex1",
+  "mixamorigRightHandIndex2",
+  "mixamorigRightHandIndex3",
+  "mixamorigRightHandIndex4",
+  "mixamorigRightHandMiddle1",
+  "mixamorigRightHandMiddle2",
+  "mixamorigRightHandMiddle3",
+  "mixamorigRightHandMiddle4",
+  "mixamorigRightHandPinky1",
+  "mixamorigRightHandPinky2",
+  "mixamorigRightHandPinky3",
+  "mixamorigRightHandPinky4",
+  "mixamorigRightHandRing1",
+  "mixamorigRightHandRing2",
+  "mixamorigRightHandRing3",
+  "mixamorigRightHandRing4",
+  "mixamorigRightHandThumb1",
+  "mixamorigRightHandThumb2",
+  "mixamorigRightHandThumb3",
+  "mixamorigRightHandThumb4"
+ ]
+}
